@@ -1,0 +1,122 @@
+/* Backbone Farmhouse Kitchen — Thomas, WV. Hand-rolled template v2. Built 2026-12-07. */
+:root{
+  --paper:#f6f1e6; --paper-2:#efe7d6; --pine:#22392e; --pine-deep:#182a21;
+  --ink:#2b2620; --ink-soft:#57503f; --rust:#a4502f; --sage:#77836b; --line:#d9d0bb;
+  --serif:Georgia,"Charter","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:16.5px/1.65 var(--sans);-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh}
+main{flex:1 0 auto}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--rust);text-decoration:none;border-bottom:1px solid rgba(164,80,47,.35)}
+a:hover{border-bottom-color:var(--rust)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--pine);color:var(--paper);padding:10px 16px;z-index:99}
+.skip:focus{left:8px}
+
+/* top bar */
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
+.topwrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 22px;padding-top:16px;padding-bottom:14px}
+.brand{font:700 19px/1.2 var(--serif);color:var(--ink);border-bottom:none;letter-spacing:.01em}
+.brand small{display:block;font:600 10.5px/1.4 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--sage)}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto}
+.top nav a{font:600 13px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);border-bottom:none;padding:6px 0}
+.top nav a:hover{color:var(--rust)}
+.top nav a.navcta{color:var(--rust)}
+
+/* hero */
+.hero{background:var(--pine);color:var(--paper);border-bottom:6px double var(--paper-2)}
+.hero .wrap{padding-top:64px;padding-bottom:56px}
+.eyebrow{font:700 12px/1.5 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:#c9b98a}
+.hero h1{font:700 clamp(34px,6vw,58px)/1.08 var(--serif);margin:14px 0 18px;max-width:16ch}
+.hero .sub{font:400 clamp(17px,2.4vw,21px)/1.55 var(--serif);font-style:italic;color:#e9e2cf;max-width:52ch}
+.herocta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;font:700 14px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:14px 20px;border:1px solid var(--paper-2);color:var(--paper);border-bottom-width:1px}
+.btn:hover{background:var(--paper-2);color:var(--pine-deep);border-bottom-width:1px}
+.btn.solid{background:var(--rust);border-color:var(--rust)}
+.btn.solid:hover{background:#8f4527;border-color:#8f4527}
+.ridge{margin-top:44px;opacity:.85}
+.ridge svg{width:100%;height:64px;display:block}
+
+/* sections */
+.sec{padding:58px 0}
+.sec + .sec{border-top:1px solid var(--line)}
+.sec h2{font:700 clamp(24px,3.4vw,32px)/1.2 var(--serif);margin-bottom:8px}
+.sec .lede{font:400 17px/1.6 var(--serif);font-style:italic;color:var(--ink-soft);max-width:64ch;margin-bottom:26px}
+.kicker{font:700 11.5px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--rust);margin-bottom:10px}
+
+/* fact rows (farm) */
+.farmgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:8px}
+@media (min-width:760px){.farmgrid{grid-template-columns:repeat(3,1fr)}}
+.farmcell{border:1px solid var(--line);background:var(--paper-2);padding:18px 18px 16px}
+.farmcell b{display:block;font:700 15px/1.3 var(--serif);margin-bottom:6px}
+.farmcell span{font:400 14.5px/1.55 var(--sans);color:var(--ink-soft)}
+
+/* people (about) */
+.folk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:10px}
+.person{border:1px solid var(--line);background:#fbf8f0;padding:20px}
+.person .medal{width:52px;height:52px;border-radius:50%;background:var(--pine);color:var(--paper);display:flex;align-items:center;justify-content:center;font:700 17px/1 var(--serif);margin-bottom:12px}
+.person b{display:block;font:700 16px/1.3 var(--serif)}
+.person i{display:block;font:400 12.5px/1.5 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--sage);margin:3px 0 9px}
+.person p{font:400 14.5px/1.6 var(--sans);color:var(--ink-soft)}
+blockquote{border-left:3px solid var(--rust);margin:26px 0 26px 4px;padding:4px 0 4px 18px;font:italic 400 18px/1.6 var(--serif);color:var(--ink)}
+blockquote .qattrib{font:600 12.5px/1.5 var(--sans);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:var(--sage);margin-top:8px}
+
+/* menu page */
+.menuflow{max-width:62ch}
+.menuflow p{margin-bottom:16px}
+.menuflow p b{font-family:var(--serif)}
+
+/* opening band */
+.band{background:var(--pine-deep);color:var(--paper);border-top:6px double var(--paper-2);border-bottom:6px double var(--paper-2)}
+.band .wrap{padding-top:44px;padding-bottom:44px}
+.band h2{font:700 clamp(22px,3vw,30px)/1.25 var(--serif)}
+.band p{color:#d9d2bd;font:400 15.5px/1.6 var(--sans);margin-top:10px;max-width:64ch}
+.band .btn{margin-top:20px}
+
+/* visit / map */
+.mapbox{border:1px solid var(--line);background:var(--paper-2);padding:10px;margin-top:18px}
+.mapbox iframe{width:100%;height:340px;border:0;display:block}
+.naprows{list-style:none;margin:6px 0 0}
+.naprows li{padding:9px 0;border-bottom:1px dotted var(--line);font:400 15.5px/1.5 var(--sans)}
+.naprows li b{font-family:var(--serif)}
+.naprows li:last-child{border-bottom:0}
+
+/* contact form */
+.cform{max-width:560px;margin-top:8px}
+.cform label{display:block;font:700 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin:18px 0 6px}
+.cform input,.cform textarea{width:100%;font:400 16px/1.5 var(--sans);color:var(--ink);background:#fbf8f0;border:1px solid var(--line);padding:12px 12px}
+.cform input:focus,.cform textarea:focus{outline:2px solid var(--sage);outline-offset:1px}
+.cform textarea{min-height:130px;resize:vertical}
+.cform button{margin-top:20px;font:700 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;background:var(--pine);color:var(--paper);border:1px solid var(--pine);padding:14px 22px;cursor:pointer}
+.cform button:hover{background:var(--pine-deep)}
+.formnote{font:400 13px/1.55 var(--sans);color:var(--ink-soft);margin-top:12px;max-width:56ch}
+
+/* breadcrumb */
+.crumbs{font:600 11.5px/1.6 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--sage);padding-top:22px}
+.crumbs a{color:var(--sage);border-bottom:none}
+.crumbs a:hover{color:var(--rust)}
+
+/* footer */
+.foot{background:var(--pine);color:#e9e2cf;border-top:6px double var(--paper-2)}
+.foot .wrap{padding-top:38px;padding-bottom:40px}
+.foot .fbrand{font:700 20px/1.3 var(--serif);color:var(--paper)}
+.foot p{font:400 14.5px/1.7 var(--sans);margin-top:6px;color:#d9d2bd;overflow-wrap:anywhere}
+.foot .fine{margin-top:18px;font:400 12px/1.6 var(--sans);color:#a9a48d;letter-spacing:.04em}
+
+/* utility pages */
+.util{min-height:56vh;display:flex;align-items:center}
+.util h1{font:700 clamp(28px,5vw,44px)/1.15 var(--serif);margin-bottom:14px}
+.util p{max-width:56ch;color:var(--ink-soft)}
+.util .btn{margin-top:22px;border-color:var(--pine);color:var(--pine)}
+.util .btn:hover{background:var(--pine);color:var(--paper)}
+
+@media (max-width:640px){
+  .topwrap{flex-direction:column;align-items:flex-start;gap:10px}
+  .top nav{margin-left:0;gap:4px 14px}
+  .hero .wrap{padding-top:44px;padding-bottom:40px}
+  .sec{padding:44px 0}
+  .mapbox iframe{height:260px}
+}
