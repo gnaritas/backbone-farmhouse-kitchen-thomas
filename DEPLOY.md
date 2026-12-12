@@ -19,9 +19,11 @@
 - POST /contact -> 303 /thanks; MAILSENT <202612071627.60850314250@smtp-relay.mailin.fr> (final container)
 - render sweep: 24 shots (1280 + 390), DOM gates 0 fails, per-shot vision clean after 2 polish fixes (farm grid 3-col, footer pin)
 
-## Photos — HOLD (12-03 ruling)
-- shop_photos.py -> NOMATCH; pre-open shop, no GBP listing, no restaurant FB/IG (backbonefarmer = name mismatch)
-- gallery re-check card wakes post-open 2026-12-12; pitch seat (12-14) enforces >=3 own photos live before any send
+## Photos — LIVE (2026-12-12, watch card t_0b48e36b)
+- GBP harvester re-run post-open: still NOMATCH (no Google listing). Owner FB page found live: facebook.com/profile.php?id=61596901539147 (875 followers, "officially open", no-reservations, women-owned, links backbonefarmhousekitchen.com)
+- 7 own photos harvested via browser; vision-checked all 7; injected 4 (ruling max): hand-painted entrance sign (reads BACKBONE FARMHOUSE KITCHEN), dining room, menu-on-table (reads name), Backbone Farm produce display. Held: owner portrait, logo graphic (art not photo), video thumb
+- Receipt: photos/photos_receipt.json (source=facebook-page). Deploy 1363ee3d SUCCESS: gph-sec live, 4/4 assets 200, robots OK, /open pixel + log line OK, _verify OK. Gallery renders 3-col desktop / 2-col mobile, no overflow
+- Gallery watch card t_0b48e36b COMPLETE; pitch seat t_95be9f90 (12-14) gate now SATISFIED (>=3 own photos live)
 
 ## Pitch — PARKED, NOT SENT
 - Card ruling: owner-local pitch window AFTER opening day. Grand opening Fri 2026-12-11. tz America/New_York (seeded lane.db shop_tz).

@@ -1,0 +1,51 @@
+{
+ "slug": "backbone-farmhouse-kitchen-thomas",
+ "biz": "Backbone Farmhouse Kitchen",
+ "detail_name": "Backbone Farmhouse Kitchen",
+ "matched_name": "Backbone Farmhouse Kitchen",
+ "matched_addr": "16454 Appalachian Hwy, Thomas, WV 26292",
+ "fid": "facebook-page-61596901539147",
+ "source": "facebook-page",
+ "harvested": "2026-12-12T08:43:52-0800",
+ "count": 4,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/934825803_122112163443563384_7900414216782834909_n.jpg",
+   "bytes": 52002,
+   "w": 414,
+   "h": 414,
+   "sha256": "079056e76eec57bb",
+   "alt": "Hand-painted Backbone Farmhouse Kitchen sign at the restaurant entrance"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/934333925_122112163611563384_7025165748063024071_n.jpg",
+   "bytes": 39379,
+   "w": 414,
+   "h": 414,
+   "sha256": "cf414e19e0310ab3",
+   "alt": "Backbone Farmhouse Kitchen dining room with communal table and bar"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/933449342_122112163521563384_4888610364898681320_n.jpg",
+   "bytes": 32947,
+   "w": 414,
+   "h": 414,
+   "sha256": "fa198c17d0c2c2b5",
+   "alt": "Backbone Farmhouse Kitchen menu on a set table"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/930531868_122107504371563384_2961254246659227789_n.jpg",
+   "bytes": 31328,
+   "w": 414,
+   "h": 414,
+   "sha256": "ee2f86e6d1d8a08c",
+   "alt": "Fresh produce and bread from Backbone Farm displayed in the dining room"
+  }
+ ],
+ "photos_available_on_listing": 7,
+ "note": "GBP harvester NOMATCH 2026-12-12 (no Google listing post-open). Photos from the shop's OWN Facebook page (facebook.com/profile.php?id=61596901539147, 875 followers, browser-verified live). Vision-checked all 7: sign + menu read 'Backbone Farmhouse Kitchen'; interiors/produce carry no competing business name. Held back: owner portrait (two women), circular logo graphic (art, not photo), video thumb."
+}
